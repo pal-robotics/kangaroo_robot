@@ -385,10 +385,10 @@
         <equality>
           <xacro:mj_robot_equality />
           <xacro:if value="${end_effector_right == 'pal-pro-gripper'}">
-            <xacro:mj_gripper_equality name="gripper_right" anchor_r="0.014 -0.0015 0" anchor_l="0.014 -0.001 0" />
+            <xacro:mj_gripper_equality name="gripper_right" />
           </xacro:if>
           <xacro:if value="${end_effector_left == 'pal-pro-gripper'}">
-            <xacro:mj_gripper_equality name="gripper_left" anchor_r="0.01475 -0.001463 0.001" anchor_l="0.0145 -0.0015 0.001"/>
+            <xacro:mj_gripper_equality name="gripper_left" />
           </xacro:if>
           <xacro:if value="${end_effector_right == 'RH8D'}">
             <xacro:mj_hand_equality name="hand" side="right" />
@@ -402,10 +402,10 @@
         <actuator>
           <xacro:mj_robot_actuators/>
           <xacro:if value="${end_effector_right == 'pal-pro-gripper'}">
-            <xacro:mj_gripper_actuators name="gripper_right" />
+            <xacro:mj_gripper_actuators name="gripper_right" mj_control="${mj_control}" />
           </xacro:if>
           <xacro:if value="${end_effector_left == 'pal-pro-gripper'}">
-            <xacro:mj_gripper_actuators name="gripper_left" />
+            <xacro:mj_gripper_actuators name="gripper_left" mj_control="${mj_control}" />
           </xacro:if>
           <xacro:if value="${end_effector_right == 'RH8D'}">
             <xacro:mj_hand_actuators name="hand" side="right" />
