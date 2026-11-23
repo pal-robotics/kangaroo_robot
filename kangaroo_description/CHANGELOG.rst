@@ -2,6 +2,17 @@
 Changelog for package kangaroo_description
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Bump cmake_minimum_required to 3.10
+* Update MuJoCo gripper macros to the current pal_pro_gripper API
+  See merge request robots/kangaroo_robot!185
+* Update MuJoCo gripper macros to the current pal_pro_gripper API
+  - Pass the required mj_control param to mj_gripper_actuators
+  - Drop the anchor params from mj_gripper_equality: the finger chain is
+  defined by the joint constraints, so no redundant connect is needed
+* Contributors: Mathias Lüdtke, Sai Kishor Kothakota, Óscar Martínez
+
 2.17.0 (2026-10-26)
 -------------------
 * Rename gripper comments to pal-pro-gripper
