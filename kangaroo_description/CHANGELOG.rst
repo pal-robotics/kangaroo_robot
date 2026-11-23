@@ -2,8 +2,8 @@
 Changelog for package kangaroo_description
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.18.0 (2026-11-23)
+-------------------
 * Bump cmake_minimum_required to 3.10
 * Update MuJoCo gripper macros to the current pal_pro_gripper API
   See merge request robots/kangaroo_robot!185

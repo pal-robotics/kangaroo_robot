@@ -2,8 +2,8 @@
 Changelog for package kangaroo_controller_configuration
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.18.0 (2026-11-23)
+-------------------
 * Bump cmake_minimum_required to 3.10
 * Contributors: Mathias Lüdtke
 
