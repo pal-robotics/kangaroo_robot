@@ -2,6 +2,13 @@
 Changelog for package kangaroo_controller_configuration
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+Forthcoming
+-----------
+* Express the impedance gains in SI units
+  See merge request robots/kangaroo_robot!188
+* update impedance current gains
+* Contributors: Daniel Costanzi, Sai Kishor Kothakota
+
 2.18.0 (2026-11-23)
 -------------------
 * Bump cmake_minimum_required to 3.10
