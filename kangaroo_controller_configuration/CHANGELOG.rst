@@ -2,8 +2,8 @@
 Changelog for package kangaroo_controller_configuration
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+2.19.0 (2026-12-16)
+-------------------
 * Express the impedance gains in SI units
   See merge request robots/kangaroo_robot!188
 * update impedance current gains
